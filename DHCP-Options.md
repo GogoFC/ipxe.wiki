@@ -20,10 +20,6 @@
 | **69**        | TFTP Server Address           | Specifies the TFTP server's IP address (alternative to 66). |
 | **77**        | User Class                    | Used to classify DHCP clients (often for PXE boot policies). |
 
----
-
-
----
 
 ## Client System Architecture Values (Option 93)
 
