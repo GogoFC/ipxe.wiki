@@ -12,6 +12,7 @@ add name=pxe-boot-bios code=67 value="'pxelinux.0'"
 # UEFI 64-bit
 add name=pxe-arch-uefi64 code=93 value=0x00000007
 add name=pxe-boot-uefi64 code=67 value="'bootx64.efi'"
+```
 
 ### Step 2: Assign Options to the DHCP Network
 
