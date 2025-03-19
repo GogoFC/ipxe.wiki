@@ -1,1 +1,3 @@
-Welcome to the ipxe wiki!
+# iPXE
+
+PXE boot docs.
