@@ -3,11 +3,11 @@
 ### PXE Boot
 
 ### ⚙️ DHCP & PXE Config
-#### - [📡 DHCP Options](DHCP-Options)
-- [📜 PXE Options](PXE-Options)
-- [📊 Arch Values](Arch-Values)
-- [🚀 iPXE Options](iPXE-Options)
-- [🔍 PXE Boot Table](PXE-Boot-Table)
+#### [📡 DHCP Options](DHCP-Options)
+#### [📜 PXE Options](PXE-Options)
+#### [📊 Arch Values](Arch-Values)
+#### [🚀 iPXE Options](iPXE-Options)
+#### [🔍 PXE Boot Table](PXE-Boot-Table)
 
 ### 🌐 Router Config
 #### 🖧 MikroTik
