@@ -13,15 +13,6 @@ add name=ipxe-http code=67 value="'http://192.168.88.254/boot.ipxe'"
 set [find address=192.168.88.0/24] dhcp-option=ipxe-http
 ```
 
----
-
-## ✅ Why Use HTTP Boot?
-- 🚀 **Faster than TFTP**
-- ⏳ **More reliable file transfers**
-- 🔗 **Direct boot using iPXE** (without TFTP delays)
-- 🌍 **Supports large boot images**
-
----
 
 ## 🔄 Step 2: Restart DHCP to Apply Changes
 
