@@ -1,16 +1,15 @@
-### [Home](https://github.com/GogoFC/ipxe/wiki)
+### [🏠 Home](https://github.com/GogoFC/ipxe/wiki)
 
 ### 📌 PXE Boot Guide
-- [🏠 Home](Home)
 
-### ⚙️ DHCP & PXE Configuration
+### ⚙️ DHCP & PXE Config
 - [📡 DHCP Options](DHCP-Options)
 - [📜 PXE Options](PXE-Options)
 - [📊 Arch Values](Arch-Values)
 - [🚀 iPXE Options](iPXE-Options)
 - [🔍 PXE Boot Table](PXE-Boot-Table)
 
-### 🌐 Router Configurations
+### 🌐 Router Config
 #### 🖧 MikroTik
 - [📟 MikroTik Setup](MikroTik-Setup)
 - [🌍 HTTP Boot](HTTP-Boot)
