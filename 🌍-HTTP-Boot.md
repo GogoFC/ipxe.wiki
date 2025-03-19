@@ -1,6 +1,5 @@
 This explains how to **configure MikroTik to use HTTP-based PXE booting** instead of **TFTP**.
 
----
 
 ## ⚡ Step 1: Configure iPXE Boot via HTTP
 
