@@ -67,31 +67,3 @@
 | iPXE (HTTP Boot) | `0x00000007` (UEFI) or `0x00000000` (BIOS) | `http://192.168.88.254/boot.ipxe` |
 
 🔗 [PXE Boot Process Table](PXE-Boot-Table)
-
----
-
-## ⚙️ MikroTik Setup
-
-### Step 1: Define DHCP Options
-```bash
-/ip dhcp-server option
-add name=pxe-tftp-server code=66 value="'192.168.88.254'"
-
-# BIOS (Legacy PXE Boot)
-add name=pxe-arch-bios code=93 value=0x00000000
-add name=pxe-boot-bios code=67 value="'pxelinux.0'"
-
-# UEFI 32-bit
-add name=pxe-arch-uefi32 code=93 value=0x00000006
-add name=pxe-boot-uefi32 code=67 value="'bootia32.efi'"
-
-# UEFI 64-bit
-add name=pxe-arch-uefi64 code=93 value=0x00000007
-add name=pxe-boot-uefi64 code=67 value="'bootx64.efi'"
-
-# UEFI ARM 64-bit
-add name=pxe-arch-arm64 code=93 value=0x0000000C
-add name=pxe-boot-arm64 code=67 value="'bootaa64.efi'"
-
-# iPXE (HTTP Boot)
-add name=ipxe-script code=67 value="'http://192.168.88.254/boot.ipxe'"
