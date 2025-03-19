@@ -1,4 +1,4 @@
-### [🏠 Home](https://github.com/GogoFC/ipxe/wiki)
+### [🏠 Home](https://github.com/GogoFC/ipxe/wiki/PXE-Boot-Documentation)
 
 ### ⚙️ DHCP & PXE
 - [📡 DHCP Options](DHCP-Options)
