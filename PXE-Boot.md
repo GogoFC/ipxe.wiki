@@ -1,5 +1,3 @@
-# PXE Boot 
-
 ## 📌 DHCP Options
 
 | **Option Code** | **Name**                           | **Description** |
