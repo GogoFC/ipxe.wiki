@@ -1,21 +1,18 @@
 ### [🏠 Home](https://github.com/GogoFC/ipxe/wiki)
 
-### PXE Boot
-
 ### ⚙️ DHCP & PXE Config
-#### [📡 DHCP Options](DHCP-Options)
-#### [📜 PXE Options](PXE-Options)
-#### [📊 Arch Values](Arch-Values)
-#### [🚀 iPXE Options](iPXE-Options)
-#### [🔍 PXE Boot Table](PXE-Boot-Table)
+- [📡 DHCP Options](DHCP-Options)
+- [📜 PXE Options](PXE-Options)
+- [📊 Arch Values](Arch-Values)
+- [🚀 iPXE Options](iPXE-Options)
+- [🔍 PXE Boot Table](PXE-Boot-Table)
 
-### 🌐 Router Config
-#### 🖧 MikroTik
+### 🖧 MikroTik
 - [📟 MikroTik Setup](MikroTik-Setup)
 - [🌍 HTTP Boot](HTTP-Boot)
 - [🔄 Restart DHCP](Restart-DHCP)
 
-#### 🏰 pfSense
+### 🏰 pfSense
 - [🛡️ pfSense Setup](pfSense-Setup)
 - [📁 TFTP Configuration](TFTP-Config)
 - [🧑‍💻 Advanced DHCP](pfSense-Advanced)
