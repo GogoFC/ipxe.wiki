@@ -1,9 +1,9 @@
 ### [🏠 Home](https://github.com/GogoFC/ipxe/wiki)
 
-### 📌 PXE Boot Guide
+### 📌 PXE Boot
 
 ### ⚙️ DHCP & PXE Config
-- [📡 DHCP Options](DHCP-Options)
+##### - [📡 DHCP Options](DHCP-Options)
 - [📜 PXE Options](PXE-Options)
 - [📊 Arch Values](Arch-Values)
 - [🚀 iPXE Options](iPXE-Options)
