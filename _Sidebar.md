@@ -1,6 +1,6 @@
 ### [🏠 Home](https://github.com/GogoFC/ipxe/wiki)
 
-### ⚙️ DHCP & PXE Config
+### ⚙️ DHCP & PXE
 - [📡 DHCP Options](DHCP-Options)
 - [📜 PXE Options](PXE-Options)
 - [📊 Arch Values](Arch-Values)
