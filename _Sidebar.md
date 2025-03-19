@@ -10,7 +10,6 @@
 ### 🖧 MikroTik
 - [📟 MikroTik Setup](MikroTik-Setup)
 - [🌍 HTTP Boot](🌍-HTTP-Boot)
-- [🔄 Restart DHCP](Restart-DHCP)
 
 ### 🏰 pfSense
 - [🛡️ pfSense Setup](pfSense-Setup)
