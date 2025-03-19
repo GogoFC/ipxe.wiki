@@ -1,4 +1,4 @@
-# PXE Boot
+### PXE Boot Documentation
 
 ## 📌 DHCP Options
 
