@@ -31,7 +31,7 @@ add name=pxe-boot-arm32 code=67 value="'bootarm.efi'"
 # UEFI 64-bit (ARM)
 add name=pxe-arch-arm64 code=93 value=0x0000000C
 add name=pxe-boot-arm64 code=67 value="'bootaa64.efi'"
-
+```
 
 ## 🏗️ Step 2: Assign DHCP Options to the Network
 
