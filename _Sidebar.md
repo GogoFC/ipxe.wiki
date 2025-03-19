@@ -12,3 +12,14 @@
 **Placeholder**
   - [Code Layout](https://github.com/churchers/vm-bhyve/wiki/Code-Layout)
   - [Coding Style](https://github.com/churchers/vm-bhyve/wiki/Style)
+
+### PXE Boot Guide
+- [Home](Home)
+- [DHCP Options](DHCP-Options)
+- [PXE Options](PXE-Options)
+- [Arch Values](Arch-Values)
+- [iPXE Options](iPXE-Options)
+- [PXE Boot Table](PXE-Boot-Table)
+- [MikroTik Setup](MikroTik-Setup)
+- [HTTP Boot](HTTP-Boot)
+- [Restart DHCP](Restart-DHCP)
