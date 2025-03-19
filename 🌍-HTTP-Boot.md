@@ -1,6 +1,4 @@
-# 🌍 HTTP Boot (iPXE)
-
-This guide explains how to **configure MikroTik to use HTTP-based PXE booting** instead of **TFTP**.
+This explains how to **configure MikroTik to use HTTP-based PXE booting** instead of **TFTP**.
 
 ---
 
@@ -32,10 +30,3 @@ After configuring HTTP boot, restart the MikroTik DHCP service:
 ```
 /ip dhcp-server restart
 ```
-
----
-
-## 🔗 Related Topics
-- **[🏟️ MikroTik Setup](MikroTik-Setup)**
-- **[🔍 PXE Boot Table](PXE-Boot-Table)**
-- **[🔄 Restart DHCP](Restart-DHCP)**
